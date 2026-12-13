@@ -1,2 +1,5 @@
-# Horoofy
-Horoofy - kids letters and numbers game (Arabic &amp; English)
+# حروفي وأرقامي
+
+لعبة للأطفال لتعلم الحروف والأرقام بالعربي والإنجليزي بأصوات تشجيع.
+
+Eng. Moataz Medhat
