@@ -299,7 +299,7 @@ button:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
 footer{position:relative;z-index:1;text-align:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom));font-size:13px;color:light-dark(#2f5d33,#b9c0d6);direction:ltr}
 footer b{font-weight:700}
 </style>
-<footer><b>Eng. Moataz Medhat</b> · v6</footer>
+<footer><b>Eng. Moataz Medhat</b> · v7</footer>
 
 <!-- OVERLAYS -->
 <style>
@@ -460,7 +460,7 @@ async function speak(parts,l){const tok=++SP.tok;if(SP.src){try{SP.src.stop()}ca
  for(const p of parts){if(tok!==SP.tok)return;if(!p)continue;let ok=false;
   if(typeof p=='object'&&p.url){ok=await playClip(p.url,tok);continue}
   if(!S.voice)continue;const id=clipFor(p,l);if(id){ok=await playClip(`audio/${id}.mp3`,tok);if(!ok)badClip.add(id)}
-  if(!ok&&tok===SP.tok){window.__voice='tts';await sayP(p,l)}}
+  if(!ok&&tok===SP.tok&&l!='ar'){window.__voice='tts';await sayP(p,l)}}
  if(tok===SP.tok)duck=false}
 function say(txt,l){speak(Array.isArray(txt)?txt:[txt],l)}
 function hush(){SP.tok++;if(SP.src){try{SP.src.stop()}catch(e){}SP.src=null}try{SY&&SY.cancel()}catch(e){}if(SP.a){try{SP.a.pause()}catch(e){}SP.a=null}if(curClip){try{curClip.pause()}catch(e){}}duck=false}
