@@ -4,8 +4,9 @@ import json, os, asyncio, shutil
 import edge_tts
 
 VOICES = {
-    'ar': ('ar-EG-SalmaNeural', '-12%', '+0Hz'),   # Egyptian Arabic, female
-    'en': ('en-US-JennyNeural', '-8%', '+0Hz'),    # clear US English, female
+    'ar': ('ar-EG-SalmaNeural', '-12%', '+0Hz'),     # Egyptian Arabic sentences (instructions, praise)
+    'msa': ('ar-SA-ZariyahNeural', '-15%', '+0Hz'),  # letter names, words and numbers in clear Fusha
+    'en': ('en-US-JennyNeural', '-8%', '+0Hz'),      # clear US English, female
 }
 
 async def main():
@@ -17,7 +18,7 @@ async def main():
 
     async def one(p):
         out = f"audio/{p['id']}.mp3"
-        voice, rate, pitch = VOICES[p['l']]
+        voice, rate, pitch = VOICES[p.get('v') or p['l']]
         async with sem:
             for k in range(5):
                 try:
