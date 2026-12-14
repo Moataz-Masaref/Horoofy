@@ -1,0 +1,890 @@
+[
+{
+"id": "2b505e44",
+"t": "أَلِف، أَرْنَب",
+"ar-EG-SalmaNeural": "ألف أرنبن",
+"ar-EG-ShakirNeural": "ألف أرنب",
+"ar-SA-ZariyahNeural": "ألف أرنب",
+"ar-SA-HamedNeural": "ألف أرنب"
+},
+{
+"id": "50ab1bcc",
+"t": "أَلِف",
+"ar-EG-SalmaNeural": "ألفن",
+"ar-EG-ShakirNeural": "ألف",
+"ar-SA-ZariyahNeural": "ألف",
+"ar-SA-HamedNeural": "ألف"
+},
+{
+"id": "15814e68",
+"t": "أَرْنَب",
+"ar-EG-SalmaNeural": "أرنب",
+"ar-EG-ShakirNeural": "أرنب",
+"ar-SA-ZariyahNeural": "أرنب",
+"ar-SA-HamedNeural": "أرنب"
+},
+{
+"id": "f5f51db0",
+"t": "بَاء، بَطَّة",
+"ar-EG-SalmaNeural": "بث بطة",
+"ar-EG-ShakirNeural": "بات",
+"ar-SA-ZariyahNeural": "ب-بطة",
+"ar-SA-HamedNeural": "ببط"
+},
+{
+"id": "19a072be",
+"t": "بَاء",
+"ar-EG-SalmaNeural": "بأن",
+"ar-EG-ShakirNeural": "بأ",
+"ar-SA-ZariyahNeural": "ب",
+"ar-SA-HamedNeural": "بأي"
+},
+{
+"id": "b1db5576",
+"t": "بَطَّة",
+"ar-EG-SalmaNeural": "بطة",
+"ar-EG-ShakirNeural": "بأ",
+"ar-SA-ZariyahNeural": "بطة",
+"ar-SA-HamedNeural": "بط"
+},
+{
+"id": "5504f01a",
+"t": "تَاء، تُفَّاحَة",
+"ar-EG-SalmaNeural": "تأتفحى",
+"ar-EG-ShakirNeural": "تتفح",
+"ar-SA-ZariyahNeural": "تتفاحة",
+"ar-SA-HamedNeural": "تطفخ"
+},
+{
+"id": "ee7f5354",
+"t": "تَاء",
+"ar-EG-SalmaNeural": "تن",
+"ar-EG-ShakirNeural": "ده",
+"ar-SA-ZariyahNeural": "تب",
+"ar-SA-HamedNeural": "ته"
+},
+{
+"id": "89b44a26",
+"t": "تُفَّاحَة",
+"ar-EG-SalmaNeural": "توفحة",
+"ar-EG-ShakirNeural": "طفا",
+"ar-SA-ZariyahNeural": "تفاحة",
+"ar-SA-HamedNeural": "تفرغ"
+},
+{
+"id": "da90b9b1",
+"t": "ثَاء، ثَعْلَب",
+"ar-EG-SalmaNeural": "سع.. سعلا بني",
+"ar-EG-ShakirNeural": "ساعة ثعلب",
+"ar-SA-ZariyahNeural": "سات، سعلب",
+"ar-SA-HamedNeural": "فاء فعلب"
+},
+{
+"id": "4b50df4f",
+"t": "ثَاء",
+"ar-EG-SalmaNeural": "س",
+"ar-EG-ShakirNeural": "سيئ",
+"ar-SA-ZariyahNeural": "ثه",
+"ar-SA-HamedNeural": "سات"
+},
+{
+"id": "e6b93f4a",
+"t": "ثَعْلَب",
+"ar-EG-SalmaNeural": "فعل بنا",
+"ar-EG-ShakirNeural": "ثعلب",
+"ar-SA-ZariyahNeural": "سعلب",
+"ar-SA-HamedNeural": "فعلت"
+},
+{
+"id": "1c1f2cc6",
+"t": "جِيم، جَمَل",
+"ar-EG-SalmaNeural": "جيم جمل",
+"ar-EG-ShakirNeural": "جيم جمل",
+"ar-SA-ZariyahNeural": "جيم جمل",
+"ar-SA-HamedNeural": "جن جمل"
+},
+{
+"id": "06d66b4f",
+"t": "جِيم",
+"ar-EG-SalmaNeural": "جيم",
+"ar-EG-ShakirNeural": "جيم",
+"ar-SA-ZariyahNeural": "جيم",
+"ar-SA-HamedNeural": "جن"
+},
+{
+"id": "37fb894b",
+"t": "جَمَل",
+"ar-EG-SalmaNeural": "جمن",
+"ar-EG-ShakirNeural": "جمل",
+"ar-SA-ZariyahNeural": "جمل",
+"ar-SA-HamedNeural": "جمل"
+},
+{
+"id": "a9d07258",
+"t": "حَاء، حُصَان",
+"ar-EG-SalmaNeural": "حق حصانني",
+"ar-EG-ShakirNeural": "ح حصان",
+"ar-SA-ZariyahNeural": "حق حصان",
+"ar-SA-HamedNeural": "حصان"
+},
+{
+"id": "62d2822d",
+"t": "حَاء",
+"ar-EG-SalmaNeural": "ح",
+"ar-EG-ShakirNeural": "ها",
+"ar-SA-ZariyahNeural": "ها!",
+"ar-SA-HamedNeural": "حن"
+},
+{
+"id": "da57dec1",
+"t": "حُصَان",
+"ar-EG-SalmaNeural": "فصان",
+"ar-EG-ShakirNeural": "حسان",
+"ar-SA-ZariyahNeural": "فصن",
+"ar-SA-HamedNeural": "حسان"
+},
+{
+"id": "ad747d44",
+"t": "خَاء، خَرُوف",
+"ar-EG-SalmaNeural": "خ.. خروف",
+"ar-EG-ShakirNeural": "خ خروف",
+"ar-SA-ZariyahNeural": "خ",
+"ar-SA-HamedNeural": "خط خرف"
+},
+{
+"id": "03ea09f8",
+"t": "خَاء",
+"ar-EG-SalmaNeural": "خ",
+"ar-EG-ShakirNeural": "ها",
+"ar-SA-ZariyahNeural": "حق",
+"ar-SA-HamedNeural": "خن"
+},
+{
+"id": "c291183c",
+"t": "خَرُوف",
+"ar-EG-SalmaNeural": "خروف",
+"ar-EG-ShakirNeural": "خروف",
+"ar-SA-ZariyahNeural": "خروف",
+"ar-SA-HamedNeural": "خرف"
+},
+{
+"id": "ca702fb9",
+"t": "دَال، دُبّ",
+"ar-EG-SalmaNeural": "دالي دب",
+"ar-EG-ShakirNeural": "دل دب",
+"ar-SA-ZariyahNeural": "دلدوب",
+"ar-SA-HamedNeural": "بالدب"
+},
+{
+"id": "832f4d4c",
+"t": "دَال",
+"ar-EG-SalmaNeural": "دل",
+"ar-EG-ShakirNeural": "دل",
+"ar-SA-ZariyahNeural": "دل",
+"ar-SA-HamedNeural": "دل"
+},
+{
+"id": "e37c12dd",
+"t": "دُبّ",
+"ar-EG-SalmaNeural": "ذهب",
+"ar-EG-ShakirNeural": "دب",
+"ar-SA-ZariyahNeural": "ديب",
+"ar-SA-HamedNeural": "دوب"
+},
+{
+"id": "e9d0f33b",
+"t": "ذَال، ذُرَة",
+"ar-EG-SalmaNeural": "ذالي ذرة",
+"ar-EG-ShakirNeural": "ذل ذر",
+"ar-SA-ZariyahNeural": "ذن زورة",
+"ar-SA-HamedNeural": "ذال ذور"
+},
+{
+"id": "0f28b935",
+"t": "ذَال",
+"ar-EG-SalmaNeural": "ذالن",
+"ar-EG-ShakirNeural": "ذل",
+"ar-SA-ZariyahNeural": "ذاين",
+"ar-SA-HamedNeural": "ذالن"
+},
+{
+"id": "76592954",
+"t": "ذُرَة",
+"ar-EG-SalmaNeural": "الزورة",
+"ar-EG-ShakirNeural": "ذور",
+"ar-SA-ZariyahNeural": "ذرا",
+"ar-SA-HamedNeural": "ذور"
+},
+{
+"id": "293f1f0a",
+"t": "رَاء، رَادْيُو",
+"ar-EG-SalmaNeural": "را راديو",
+"ar-EG-ShakirNeural": "را راديو",
+"ar-SA-ZariyahNeural": "را رديو",
+"ar-SA-HamedNeural": "براد براديو"
+},
+{
+"id": "04d26a41",
+"t": "رَاء",
+"ar-EG-SalmaNeural": "برا",
+"ar-EG-ShakirNeural": "برا",
+"ar-SA-ZariyahNeural": "أرى",
+"ar-SA-HamedNeural": "براث"
+},
+{
+"id": "0c342335",
+"t": "رَادْيُو",
+"ar-EG-SalmaNeural": "برديو",
+"ar-EG-ShakirNeural": "راديو",
+"ar-SA-ZariyahNeural": "الرديو",
+"ar-SA-HamedNeural": "براديو"
+},
+{
+"id": "20a492fd",
+"t": "زَاي، زَرَافَة",
+"ar-EG-SalmaNeural": "زي زرافة",
+"ar-EG-ShakirNeural": "زي زرف",
+"ar-SA-ZariyahNeural": "زي زراف",
+"ar-SA-HamedNeural": "زي زرف"
+},
+{
+"id": "6a0220bd",
+"t": "زَاي",
+"ar-EG-SalmaNeural": "زي",
+"ar-EG-ShakirNeural": "زي",
+"ar-SA-ZariyahNeural": "زي",
+"ar-SA-HamedNeural": "سي"
+},
+{
+"id": "d16639ba",
+"t": "زَرَافَة",
+"ar-EG-SalmaNeural": "زراف",
+"ar-EG-ShakirNeural": "زراث",
+"ar-SA-ZariyahNeural": "زرف",
+"ar-SA-HamedNeural": "زرف"
+},
+{
+"id": "840c45fd",
+"t": "سِين، سَمَكَة",
+"ar-EG-SalmaNeural": "سين سمات",
+"ar-EG-ShakirNeural": "سين سمك",
+"ar-SA-ZariyahNeural": "سين سمك",
+"ar-SA-HamedNeural": "سنة، سمك"
+},
+{
+"id": "b9f79c27",
+"t": "سِين",
+"ar-EG-SalmaNeural": "سن",
+"ar-EG-ShakirNeural": "سين",
+"ar-SA-ZariyahNeural": "سين",
+"ar-SA-HamedNeural": "سن"
+},
+{
+"id": "8d827f6e",
+"t": "سَمَكَة",
+"ar-EG-SalmaNeural": "سامت",
+"ar-EG-ShakirNeural": "سمك",
+"ar-SA-ZariyahNeural": "سمك",
+"ar-SA-HamedNeural": "سمك"
+},
+{
+"id": "220a5ab0",
+"t": "شِين، شَمْس",
+"ar-EG-SalmaNeural": "تشين شمس",
+"ar-EG-ShakirNeural": "شين شمس",
+"ar-SA-ZariyahNeural": "شن. شمس",
+"ar-SA-HamedNeural": "شين شمس"
+},
+{
+"id": "f9a3736a",
+"t": "شِين",
+"ar-EG-SalmaNeural": "شن",
+"ar-EG-ShakirNeural": "شين",
+"ar-SA-ZariyahNeural": "شن",
+"ar-SA-HamedNeural": "شن"
+},
+{
+"id": "1ea7bb12",
+"t": "شَمْس",
+"ar-EG-SalmaNeural": "شمس",
+"ar-EG-ShakirNeural": "شمس",
+"ar-SA-ZariyahNeural": "شمس",
+"ar-SA-HamedNeural": "شنس"
+},
+{
+"id": "f2988016",
+"t": "صَاد، صَارُوخ",
+"ar-EG-SalmaNeural": "صدى صروح",
+"ar-EG-ShakirNeural": "صد صروخ",
+"ar-SA-ZariyahNeural": "صدى صروح",
+"ar-SA-HamedNeural": "صد صروخ"
+},
+{
+"id": "7541c64b",
+"t": "صَاد",
+"ar-EG-SalmaNeural": "صدق",
+"ar-EG-ShakirNeural": "صد",
+"ar-SA-ZariyahNeural": "صد",
+"ar-SA-HamedNeural": "صد"
+},
+{
+"id": "1c313eab",
+"t": "صَارُوخ",
+"ar-EG-SalmaNeural": "ساروخو",
+"ar-EG-ShakirNeural": "صروخ",
+"ar-SA-ZariyahNeural": "صروح",
+"ar-SA-HamedNeural": "صروخ"
+},
+{
+"id": "62b103b9",
+"t": "ضَاد، ضِفْدَع",
+"ar-EG-SalmaNeural": "دو دو دو دو",
+"ar-EG-ShakirNeural": "ضد دفدع",
+"ar-SA-ZariyahNeural": "ضد دفدع",
+"ar-SA-HamedNeural": "بود بصدا"
+},
+{
+"id": "e2722c3a",
+"t": "ضَاد",
+"ar-EG-SalmaNeural": "دد",
+"ar-EG-ShakirNeural": "بد",
+"ar-SA-ZariyahNeural": "داد",
+"ar-SA-HamedNeural": "دد"
+},
+{
+"id": "517b94e3",
+"t": "ضِفْدَع",
+"ar-EG-SalmaNeural": "دزدال",
+"ar-EG-ShakirNeural": "ضفدع",
+"ar-SA-ZariyahNeural": "ذفده",
+"ar-SA-HamedNeural": "دفداء"
+},
+{
+"id": "92099803",
+"t": "طَاء، طَيَّارَة",
+"ar-EG-SalmaNeural": "تاركتا يار",
+"ar-EG-ShakirNeural": "طاء طيار",
+"ar-SA-ZariyahNeural": "فا طيارة",
+"ar-SA-HamedNeural": "طاق طيار"
+},
+{
+"id": "274d662b",
+"t": "طَاء",
+"ar-EG-SalmaNeural": "طه",
+"ar-EG-ShakirNeural": "با",
+"ar-SA-ZariyahNeural": "فوق",
+"ar-SA-HamedNeural": "بأ"
+},
+{
+"id": "146d6926",
+"t": "طَيَّارَة",
+"ar-EG-SalmaNeural": "فاير",
+"ar-EG-ShakirNeural": "طيار",
+"ar-SA-ZariyahNeural": "طيار",
+"ar-SA-HamedNeural": "بيار"
+},
+{
+"id": "b1bc581a",
+"t": "ظَاء، ظَرْف",
+"ar-EG-SalmaNeural": "ذى ذرفي",
+"ar-EG-ShakirNeural": "و ورف",
+"ar-SA-ZariyahNeural": "ذى ذرف",
+"ar-SA-HamedNeural": "ضع ظرف"
+},
+{
+"id": "752592ce",
+"t": "ظَاء",
+"ar-EG-SalmaNeural": "ذه",
+"ar-EG-ShakirNeural": "و",
+"ar-SA-ZariyahNeural": "ذهب",
+"ar-SA-HamedNeural": "و"
+},
+{
+"id": "990c3394",
+"t": "ظَرْف",
+"ar-EG-SalmaNeural": "ذات أفضل",
+"ar-EG-ShakirNeural": "ورف",
+"ar-SA-ZariyahNeural": "ورف",
+"ar-SA-HamedNeural": "ظرف"
+},
+{
+"id": "0d1f23d8",
+"t": "عَيْن، عِنَب",
+"ar-EG-SalmaNeural": "1. عينبن",
+"ar-EG-ShakirNeural": "عين",
+"ar-SA-ZariyahNeural": "آين، آينب",
+"ar-SA-HamedNeural": "عين عينب"
+},
+{
+"id": "cc41c185",
+"t": "عَيْن",
+"ar-EG-SalmaNeural": "آهن",
+"ar-EG-ShakirNeural": "آين",
+"ar-SA-ZariyahNeural": "1",
+"ar-SA-HamedNeural": "باين"
+},
+{
+"id": "5631c167",
+"t": "عِنَب",
+"ar-EG-SalmaNeural": "عينبت",
+"ar-EG-ShakirNeural": "عينب",
+"ar-SA-ZariyahNeural": "آينب",
+"ar-SA-HamedNeural": "أينك؟"
+},
+{
+"id": "a298637d",
+"t": "غَيْن، غَزَال",
+"ar-EG-SalmaNeural": "غين، وزن",
+"ar-EG-ShakirNeural": "غين غزال",
+"ar-SA-ZariyahNeural": "عين، وزن",
+"ar-SA-HamedNeural": "غين غزال"
+},
+{
+"id": "b5e91db0",
+"t": "غَيْن",
+"ar-EG-SalmaNeural": "رين",
+"ar-EG-ShakirNeural": "غين",
+"ar-SA-ZariyahNeural": "وين",
+"ar-SA-HamedNeural": "رعين"
+},
+{
+"id": "ec0dcf2d",
+"t": "غَزَال",
+"ar-EG-SalmaNeural": "ذا زين",
+"ar-EG-ShakirNeural": "غزل",
+"ar-SA-ZariyahNeural": "وزن",
+"ar-SA-HamedNeural": "رزل"
+},
+{
+"id": "010469cc",
+"t": "فَاء، فِيل",
+"ar-EG-SalmaNeural": "فأ فيه",
+"ar-EG-ShakirNeural": "ف- فيل",
+"ar-SA-ZariyahNeural": "فت فين",
+"ar-SA-HamedNeural": "ف- فيذ"
+},
+{
+"id": "795bc7d1",
+"t": "فَاء",
+"ar-EG-SalmaNeural": "ف",
+"ar-EG-ShakirNeural": "فه",
+"ar-SA-ZariyahNeural": "فه",
+"ar-SA-HamedNeural": "ثق"
+},
+{
+"id": "f95339c7",
+"t": "فِيل",
+"ar-EG-SalmaNeural": "فيل",
+"ar-EG-ShakirNeural": "فلد",
+"ar-SA-ZariyahNeural": "فيل",
+"ar-SA-HamedNeural": "فيل"
+},
+{
+"id": "14ed6e28",
+"t": "قَاف، قُطَّة",
+"ar-EG-SalmaNeural": "طف قطة",
+"ar-EG-ShakirNeural": "قف قط",
+"ar-SA-ZariyahNeural": "كاف كوتو",
+"ar-SA-HamedNeural": "قف قطة"
+},
+{
+"id": "7a73e6bc",
+"t": "قَاف",
+"ar-EG-SalmaNeural": "فوف",
+"ar-EG-ShakirNeural": "قف",
+"ar-SA-ZariyahNeural": "خاف",
+"ar-SA-HamedNeural": "قل"
+},
+{
+"id": "c24bb5a4",
+"t": "قُطَّة",
+"ar-EG-SalmaNeural": "فقط أ",
+"ar-EG-ShakirNeural": "قد",
+"ar-SA-ZariyahNeural": "خطة",
+"ar-SA-HamedNeural": "قد"
+},
+{
+"id": "aa5cf912",
+"t": "كَاف، كَلْب",
+"ar-EG-SalmaNeural": "كافن، كلب",
+"ar-EG-ShakirNeural": "كاث كلب",
+"ar-SA-ZariyahNeural": "كافن، كلبة",
+"ar-SA-HamedNeural": "كثل كلبت"
+},
+{
+"id": "ccc2b6f7",
+"t": "كَاف",
+"ar-EG-SalmaNeural": "كافن",
+"ar-EG-ShakirNeural": "كث",
+"ar-SA-ZariyahNeural": "كف",
+"ar-SA-HamedNeural": "كافي"
+},
+{
+"id": "a6c4e2f7",
+"t": "كَلْب",
+"ar-EG-SalmaNeural": "تلبن",
+"ar-EG-ShakirNeural": "كلب",
+"ar-SA-ZariyahNeural": "كلب",
+"ar-SA-HamedNeural": "كلب"
+},
+{
+"id": "ed8449d7",
+"t": "لَام، لَمُون",
+"ar-EG-SalmaNeural": "لامي لامونن",
+"ar-EG-ShakirNeural": "لام لمون",
+"ar-SA-ZariyahNeural": "لم",
+"ar-SA-HamedNeural": "لم"
+},
+{
+"id": "4df51e8e",
+"t": "لَام",
+"ar-EG-SalmaNeural": "لم",
+"ar-EG-ShakirNeural": "لم",
+"ar-SA-ZariyahNeural": "لم",
+"ar-SA-HamedNeural": "لن"
+},
+{
+"id": "107f9a21",
+"t": "لَمُون",
+"ar-EG-SalmaNeural": "لمون",
+"ar-EG-ShakirNeural": "لمون",
+"ar-SA-ZariyahNeural": "لمون",
+"ar-SA-HamedNeural": "لمون"
+},
+{
+"id": "5eb60857",
+"t": "مِيم، مُوز",
+"ar-EG-SalmaNeural": "ميم موز",
+"ar-EG-ShakirNeural": "ميم موس",
+"ar-SA-ZariyahNeural": "ميم موز",
+"ar-SA-HamedNeural": "من موز"
+},
+{
+"id": "4d463bd8",
+"t": "مِيم",
+"ar-EG-SalmaNeural": "ميم",
+"ar-EG-ShakirNeural": "ميم",
+"ar-SA-ZariyahNeural": "ميم",
+"ar-SA-HamedNeural": "مين"
+},
+{
+"id": "b44719cf",
+"t": "مُوز",
+"ar-EG-SalmaNeural": "موز",
+"ar-EG-ShakirNeural": "موز",
+"ar-SA-ZariyahNeural": "موز",
+"ar-SA-HamedNeural": "موز"
+},
+{
+"id": "d0701d72",
+"t": "نُون، نَحْلَة",
+"ar-EG-SalmaNeural": "نون نحلة",
+"ar-EG-ShakirNeural": "نون نحلة",
+"ar-SA-ZariyahNeural": "نن نحلة",
+"ar-SA-HamedNeural": "نون نحل"
+},
+{
+"id": "83e4794e",
+"t": "نُون",
+"ar-EG-SalmaNeural": "نون",
+"ar-EG-ShakirNeural": "نون",
+"ar-SA-ZariyahNeural": "نن",
+"ar-SA-HamedNeural": "نن"
+},
+{
+"id": "8995b924",
+"t": "نَحْلَة",
+"ar-EG-SalmaNeural": "نحلة",
+"ar-EG-ShakirNeural": "نحل",
+"ar-SA-ZariyahNeural": "نحلة",
+"ar-SA-HamedNeural": "نحلة"
+},
+{
+"id": "0a6f652e",
+"t": "هَاء، هَدِيَّة",
+"ar-EG-SalmaNeural": "هاها هدية",
+"ar-EG-ShakirNeural": "ها هدي",
+"ar-SA-ZariyahNeural": "هاها هدي",
+"ar-SA-HamedNeural": "حق هدي"
+},
+{
+"id": "022d9ffb",
+"t": "هَاء",
+"ar-EG-SalmaNeural": "هه",
+"ar-EG-ShakirNeural": "هه",
+"ar-SA-ZariyahNeural": "ها",
+"ar-SA-HamedNeural": "هك"
+},
+{
+"id": "739bd4b5",
+"t": "هَدِيَّة",
+"ar-EG-SalmaNeural": "هدية",
+"ar-EG-ShakirNeural": "هدي",
+"ar-SA-ZariyahNeural": "هدية",
+"ar-SA-HamedNeural": "هدي"
+},
+{
+"id": "648ae6e8",
+"t": "وَاو، وَرْدَة",
+"ar-EG-SalmaNeural": "وورد",
+"ar-EG-ShakirNeural": "و",
+"ar-SA-ZariyahNeural": "و",
+"ar-SA-HamedNeural": "وورد"
+},
+{
+"id": "a05ea239",
+"t": "وَاو",
+"ar-EG-SalmaNeural": "و",
+"ar-EG-ShakirNeural": "وال",
+"ar-SA-ZariyahNeural": "وو",
+"ar-SA-HamedNeural": "و"
+},
+{
+"id": "43344fdd",
+"t": "وَرْدَة",
+"ar-EG-SalmaNeural": "وردة",
+"ar-EG-ShakirNeural": "ورد",
+"ar-SA-ZariyahNeural": "ورد",
+"ar-SA-HamedNeural": "ورد"
+},
+{
+"id": "04c0a209",
+"t": "يَاء، إِيد",
+"ar-EG-SalmaNeural": "ياري",
+"ar-EG-ShakirNeural": "يات إيد",
+"ar-SA-ZariyahNeural": "يد",
+"ar-SA-HamedNeural": "يتد"
+},
+{
+"id": "bd376c74",
+"t": "يَاء",
+"ar-EG-SalmaNeural": "Yeah",
+"ar-EG-ShakirNeural": "Yeah",
+"ar-SA-ZariyahNeural": "Yeah",
+"ar-SA-HamedNeural": "يك"
+},
+{
+"id": "5c0d6f85",
+"t": "إِيد",
+"ar-EG-SalmaNeural": "ده",
+"ar-EG-ShakirNeural": "إند",
+"ar-SA-ZariyahNeural": "اد",
+"ar-SA-HamedNeural": "فيد"
+},
+{
+"id": "8be58807",
+"t": "وَاحِد",
+"ar-EG-SalmaNeural": "واحد",
+"ar-EG-ShakirNeural": "واحد",
+"ar-SA-ZariyahNeural": "واحد",
+"ar-SA-HamedNeural": "واحد"
+},
+{
+"id": "09335f47",
+"t": "اِثْنَيْن",
+"ar-EG-SalmaNeural": "تسنين",
+"ar-EG-ShakirNeural": "S9",
+"ar-SA-ZariyahNeural": "اثنين",
+"ar-SA-HamedNeural": "أثنين"
+},
+{
+"id": "e1780132",
+"t": "ثَلَاثَة",
+"ar-EG-SalmaNeural": "ثلاثة",
+"ar-EG-ShakirNeural": "سلسة",
+"ar-SA-ZariyahNeural": "سنة",
+"ar-SA-HamedNeural": "ثلاثة"
+},
+{
+"id": "e29d8430",
+"t": "أَرْبَعَة",
+"ar-EG-SalmaNeural": "أربعة",
+"ar-EG-ShakirNeural": "أربع",
+"ar-SA-ZariyahNeural": "أربعة",
+"ar-SA-HamedNeural": "بربا"
+},
+{
+"id": "542032fb",
+"t": "خَمْسَة",
+"ar-EG-SalmaNeural": "خمسة",
+"ar-EG-ShakirNeural": "خمسة",
+"ar-SA-ZariyahNeural": "خمسة",
+"ar-SA-HamedNeural": "خمسة"
+},
+{
+"id": "0fe5a496",
+"t": "سِتَّة",
+"ar-EG-SalmaNeural": "ستة تة",
+"ar-EG-ShakirNeural": "6",
+"ar-SA-ZariyahNeural": "6",
+"ar-SA-HamedNeural": "6"
+},
+{
+"id": "dfced133",
+"t": "سَبْعَة",
+"ar-EG-SalmaNeural": "صباح",
+"ar-EG-ShakirNeural": "سبع",
+"ar-SA-ZariyahNeural": "7",
+"ar-SA-HamedNeural": "سبع"
+},
+{
+"id": "7df2ba56",
+"t": "ثَمَانْيَة",
+"ar-EG-SalmaNeural": "ثمانية",
+"ar-EG-ShakirNeural": "ثماني",
+"ar-SA-ZariyahNeural": "ثمانية",
+"ar-SA-HamedNeural": "ثمانية"
+},
+{
+"id": "76460bf3",
+"t": "تِسْعَة",
+"ar-EG-SalmaNeural": "تسع",
+"ar-EG-ShakirNeural": "دس-صا",
+"ar-SA-ZariyahNeural": "تسع",
+"ar-SA-HamedNeural": "تسع"
+},
+{
+"id": "2719d999",
+"t": "عَشَرَة",
+"ar-EG-SalmaNeural": "10",
+"ar-EG-ShakirNeural": "عشر",
+"ar-SA-ZariyahNeural": "عشرة",
+"ar-SA-HamedNeural": "آشر"
+},
+{
+"id": "44fa0414",
+"t": "كَام تُفَّاحَة؟",
+"ar-EG-SalmaNeural": "كم تفاحة؟",
+"ar-EG-ShakirNeural": "كم طفح",
+"ar-SA-ZariyahNeural": "كم تفاح؟",
+"ar-SA-HamedNeural": "كانت فاح"
+},
+{
+"id": "a84307c2",
+"t": "كَام نِجْمَة؟",
+"ar-EG-SalmaNeural": "كم نم",
+"ar-EG-ShakirNeural": "كنقبم",
+"ar-SA-ZariyahNeural": "كم نجم",
+"ar-SA-HamedNeural": "كم نجن؟"
+},
+{
+"id": "2a280312",
+"t": "كَام بَالُونَة؟",
+"ar-EG-SalmaNeural": "كم بلون",
+"ar-EG-ShakirNeural": "كم بالون",
+"ar-SA-ZariyahNeural": "كمبالون",
+"ar-SA-HamedNeural": "كنبلون"
+},
+{
+"id": "b17e500e",
+"t": "كَام سَمَكَة؟",
+"ar-EG-SalmaNeural": "كم سمك؟",
+"ar-EG-ShakirNeural": "كم سمك؟",
+"ar-SA-ZariyahNeural": "كم سمك؟",
+"ar-SA-HamedNeural": "كم سمك؟"
+},
+{
+"id": "427b3e33",
+"t": "كَام وَرْدَة؟",
+"ar-EG-SalmaNeural": "كم ورد",
+"ar-EG-ShakirNeural": "كم ورد",
+"ar-SA-ZariyahNeural": "كم ورد",
+"ar-SA-HamedNeural": "كم ورد؟"
+},
+{
+"id": "cdff9bb8",
+"t": "كَام بَطَّة؟",
+"ar-EG-SalmaNeural": "كم بكتل",
+"ar-EG-ShakirNeural": "كم بط",
+"ar-SA-ZariyahNeural": "كم بطة؟",
+"ar-SA-HamedNeural": "كنبط"
+},
+{
+"id": "9da15811",
+"t": "كَام فَرَاوْلَايَة؟",
+"ar-EG-SalmaNeural": "كم فرولي",
+"ar-EG-ShakirNeural": "كم فرولاي",
+"ar-SA-ZariyahNeural": "كم فرولي",
+"ar-SA-HamedNeural": "كنثرولاي"
+},
+{
+"id": "17936adc",
+"t": "كَام دَعْسُوقَة؟",
+"ar-EG-SalmaNeural": "تم دعى سوق",
+"ar-EG-ShakirNeural": "كم دعصو",
+"ar-SA-ZariyahNeural": "كم دعا سوق؟",
+"ar-SA-HamedNeural": "كندع صوت"
+},
+{
+"id": "bfb4b393",
+"t": "الحُرُوف العَرَبِي",
+"ar-EG-SalmaNeural": "الفروف العربي",
+"ar-EG-ShakirNeural": "الحروف العربي",
+"ar-SA-ZariyahNeural": "الحروف العربية",
+"ar-SA-HamedNeural": "الحروف العربي"
+},
+{
+"id": "38690008",
+"t": "الأَرْقَام العَرَبِي",
+"ar-EG-SalmaNeural": "الأرقام العربي",
+"ar-EG-ShakirNeural": "الأرقام العربي",
+"ar-SA-ZariyahNeural": "الأرقام العربية",
+"ar-SA-HamedNeural": "الأرقام العربي"
+},
+{
+"id": "8ff192aa",
+"t": "بْرَافُو عَلِيكِي!",
+"ar-EG-SalmaNeural": "برافو عليكي",
+"ar-EG-ShakirNeural": "برافو عليكي",
+"ar-SA-ZariyahNeural": "برافو عليكي",
+"ar-SA-HamedNeural": "برافو عليكي"
+},
+{
+"id": "9972fc90",
+"t": "شَاطْرَة أَوِي!",
+"ar-EG-SalmaNeural": "شطر أول",
+"ar-EG-ShakirNeural": "شطر أوي",
+"ar-SA-ZariyahNeural": "شطر أوي",
+"ar-SA-HamedNeural": "شطر أوي"
+},
+{
+"id": "243c4b0e",
+"t": "مُمْتَاز!",
+"ar-EG-SalmaNeural": "ممتاز",
+"ar-EG-ShakirNeural": "منتز",
+"ar-SA-ZariyahNeural": "بومتاز",
+"ar-SA-HamedNeural": "منتز"
+},
+{
+"id": "4b5d1c41",
+"t": "جَمِيل جِدًّا!",
+"ar-EG-SalmaNeural": "جميل جدا",
+"ar-EG-ShakirNeural": "جميل جدا",
+"ar-SA-ZariyahNeural": "جميل جدا",
+"ar-SA-HamedNeural": "جميل جدا"
+},
+{
+"id": "31c7baa4",
+"t": "هَايْلَة!",
+"ar-EG-SalmaNeural": "هايني",
+"ar-EG-ShakirNeural": "هاين",
+"ar-SA-ZariyahNeural": "هيلة",
+"ar-SA-HamedNeural": "هير"
+},
+{
+"id": "a3211928",
+"t": "إِنْتِي بَطَلَة!",
+"ar-EG-SalmaNeural": "انتي بطلي",
+"ar-EG-ShakirNeural": "انتي بطل",
+"ar-SA-ZariyahNeural": "انتي بطلة",
+"ar-SA-HamedNeural": "انت بطل"
+},
+{
+"id": "97cc95e7",
+"t": "الأَرْنَب شِبِع!",
+"ar-EG-SalmaNeural": "الأرنب شبع",
+"ar-EG-ShakirNeural": "الأرنب شبعة",
+"ar-SA-ZariyahNeural": "الأرنب شبع",
+"ar-SA-HamedNeural": "الأرنب شبع"
+}
+]
