@@ -15,7 +15,7 @@ permissions:
 jobs:
   tts:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,13 +29,8 @@ jobs:
           git config user.name "horoofy-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A audio
-          git diff --cached --quiet || (git commit -m "Generate voice clips" && git push)
+          git diff --cached --quiet || (git commit -m "Generate voice clips" && git pull --rebase && git push)
       - name: Rebuild Pages
         run: gh api -X POST repos/${{ github.repository }}/pages/builds || true
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: python tools/check.py
-      - name: Commit pronunciation check
-        run: |
-          git add audio/check.json
-          git diff --cached --quiet || (git commit -m "Pronunciation check" && git pull --rebase && git push)

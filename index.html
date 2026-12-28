@@ -299,7 +299,7 @@ button:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
 footer{position:relative;z-index:1;text-align:center;padding:8px 16px calc(8px + env(safe-area-inset-bottom));font-size:13px;color:light-dark(#2f5d33,#b9c0d6);direction:ltr}
 footer b{font-weight:700}
 </style>
-<footer><b>Eng. Moataz Medhat</b> · v7</footer>
+<footer><b>Eng. Moataz Medhat</b> · v8</footer>
 
 <!-- OVERLAYS -->
 <style>
@@ -418,7 +418,10 @@ let cur='ar';const C=()=>CATS[cur];const L=()=>C().lang;
 
 /* ================= sound ================= */
 let ac,mg;
-function A(){try{if(!ac){const K=window.AudioContext||window.webkitAudioContext;if(K){ac=new K;mg=ac.createGain();mg.gain.value=.05;mg.connect(ac.destination)}}if(ac&&ac.state==='suspended')ac.resume()}catch(e){}return ac}
+function A(){try{if(!ac){const K=window.AudioContext||window.webkitAudioContext;if(K){ac=new K;mg=ac.createGain();mg.gain.value=.05;mg.connect(ac.destination);
+ /* v8: كل الأصوات (الجمل وصوت ماما) بتعدي على ضاغط + تعلية عشان تطلع بنفس العلو وأوضح */
+ try{vc=ac.createDynamicsCompressor();vc.threshold.value=-22;vc.knee.value=8;vc.ratio.value=4;vc.attack.value=.004;vc.release.value=.2;vg=ac.createGain();vg.gain.value=1.35;vc.connect(vg);vg.connect(ac.destination)}catch(e){vc=null}}}if(ac&&ac.state==='suspended')ac.resume()}catch(e){}return ac}
+let vc=null,vg=null;const vOut=()=>vc||ac.destination;
 function tone(f,t0,d,type,vol,f2,dest){const a=A();if(!a)return;const t=a.currentTime+t0,o=a.createOscillator(),g=a.createGain();o.type=type||'triangle';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol||.2,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(dest||a.destination);o.start(t);o.stop(t+d+.05)}
 function noise(t0,d,vol,fq){const a=A();if(!a)return;const len=Math.floor(a.sampleRate*d),b=a.createBuffer(1,len,a.sampleRate),x=b.getChannelData(0);for(let i=0;i<len;i++)x[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.5);const s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=fq||1200;g.gain.value=vol;s.connect(f).connect(g).connect(a.destination);s.start(a.currentTime+t0)}
 function claps(dur){for(let k=0;k<dur*26;k++)noise(Math.random()*dur,.06,.15+Math.random()*.2,900+Math.random()*1600)}
@@ -450,16 +453,16 @@ const SP={tok:0,a:null};
 function clipFor(t,l){const id=fnv(l+'|'+String(t).trim());return AUD.has(id)&&!badClip.has(id)?id:null}
 const BUF=new Map();
 function loadBuf(url){if(BUF.has(url))return BUF.get(url);const a=A();if(!a)return Promise.reject(0);const p=fetch(url).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((res,rej)=>{try{const q=a.decodeAudioData(b,res,rej);if(q&&q.catch)q.catch(rej)}catch(e){rej(e)}}));BUF.set(url,p);p.catch(()=>BUF.delete(url));return p}
-function htmlClip(url){return new Promise(res=>{let d=false;const fin=ok=>{if(d)return;d=true;res(ok)};try{const a=new Audio(url);SP.a=a;a.onended=()=>fin(true);a.onerror=()=>fin(false);a.play().catch(()=>fin(false));setTimeout(()=>fin(true),9000)}catch(e){fin(false)}})}
+function htmlClip(url){return new Promise(res=>{let d=false;const fin=ok=>{if(d)return;d=true;res(ok)};try{const a=new Audio(url);viaChain(a);SP.a=a;a.onended=()=>fin(true);a.onerror=()=>fin(false);a.play().catch(()=>fin(false));setTimeout(()=>fin(true),9000)}catch(e){fin(false)}})}
 /* clips play through Web Audio: once unlocked by the first tap it plays on iPhone & Android without new taps */
 async function playClip(url,tok){let buf;try{buf=await loadBuf(url)}catch(e){buf=null}
  if(tok!=null&&tok!==SP.tok)return true;
  const a=A();if(!buf||!a)return htmlClip(url);
- return new Promise(res=>{let d=false;const fin=ok=>{if(d)return;d=true;res(ok)};try{if(a.state!=='running')a.resume();const s=a.createBufferSource();s.buffer=buf;s.connect(a.destination);SP.src=s;s.onended=()=>fin(true);s.start();window.__voice='clip';setTimeout(()=>fin(true),buf.duration*1000+600)}catch(e){fin(false)}})}
+ return new Promise(res=>{let d=false;const fin=ok=>{if(d)return;d=true;res(ok)};try{if(a.state!=='running')a.resume();const s=a.createBufferSource();s.buffer=buf;s.connect(vOut());SP.src=s;s.onended=()=>fin(true);s.start();window.__voice='clip';setTimeout(()=>fin(true),buf.duration*1000+600)}catch(e){fin(false)}})}
 async function speak(parts,l){const tok=++SP.tok;if(SP.src){try{SP.src.stop()}catch(e){}SP.src=null}try{SY&&SY.cancel()}catch(e){}if(SP.a){SP.a.pause();SP.a=null}duck=true;
  for(const p of parts){if(tok!==SP.tok)return;if(!p)continue;let ok=false;
   if(typeof p=='object'&&p.url){ok=await playClip(p.url,tok);continue}
-  if(!S.voice)continue;const id=clipFor(p,l);if(id){ok=await playClip(`audio/${id}.mp3`,tok);if(!ok)badClip.add(id)}
+  if(!S.voice)continue;const id=clipFor(p,l);if(id){ok=await playClip(`audio/${id}.mp3`,tok);if(!ok){BUF.delete(`audio/${id}.mp3`);ok=await htmlClip(`audio/${id}.mp3`);if(!ok)badClip.add(id)}}
   if(!ok&&tok===SP.tok&&l!='ar'){window.__voice='tts';await sayP(p,l)}}
  if(tok===SP.tok)duck=false}
 function say(txt,l){speak(Array.isArray(txt)?txt:[txt],l)}
@@ -473,7 +476,8 @@ function idb(){return new Promise((res,rej)=>{if(momDB)return res(momDB);try{con
 async function momLoad(){try{const db=await idb();const all=await new Promise((res,rej)=>{const q=db.transaction('clips').objectStore('clips').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});Object.keys(MOM).forEach(k=>{MOM[k].forEach(c=>URL.revokeObjectURL(c.url));MOM[k]=[]});all.sort((a,b)=>a.t-b.t).forEach(c=>{if(MOM[c.kind])MOM[c.kind].push({id:c.id,url:URL.createObjectURL(c.blob)})})}catch(e){}paintMom()}
 async function momSave(kind,blob){try{const db=await idb();await new Promise((res,rej)=>{const tx=db.transaction('clips','readwrite');tx.objectStore('clips').put({id:kind+'-'+Date.now(),kind,blob,t:Date.now()});tx.oncomplete=res;tx.onerror=()=>rej(tx.error)});await momLoad();return true}catch(e){tip('مقدرتش أحفظ التسجيل على الجهاز ده');return false}}
 async function momDel(id){try{const db=await idb();await new Promise(res=>{const tx=db.transaction('clips','readwrite');tx.objectStore('clips').delete(id);tx.oncomplete=res;tx.onerror=res});await momLoad()}catch(e){}}
-function playUrl(url){return new Promise(res=>{try{if(curClip){curClip.pause()}const a=new Audio(url);curClip=a;duck=true;let d=false;const done=()=>{if(d)return;d=true;duck=false;res(true)};a.onended=done;a.onerror=done;a.play().catch(done);setTimeout(done,9000)}catch(e){res(false)}})}
+function viaChain(el){try{const x=A();if(x&&vc&&!el.__src){el.__src=x.createMediaElementSource(el);el.__src.connect(vOut())}}catch(e){}}
+function playUrl(url){return new Promise(res=>{try{if(curClip){curClip.pause()}const a=new Audio(url);viaChain(a);curClip=a;duck=true;let d=false;const done=()=>{if(d)return;d=true;duck=false;res(true)};a.onended=done;a.onerror=done;a.play().catch(done);setTimeout(done,9000)}catch(e){res(false)}})}
 function sayP(txt,l){return new Promise(res=>{if(!SY||!S.voice||!txt){res();return}try{SY.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=l=='ar'?'ar-SA':'en-US';const v=pickV(l);if(v)u.voice=v;u.rate=l=='ar'?.82:.85;u.pitch=1.2;duck=true;let d=false;const fin=()=>{if(d)return;d=true;duck=false;res()};u.onend=u.onerror=fin;SY.speak(u);setTimeout(fin,Math.max(2500,txt.length*140))}catch(e){res()}})}
 /* kind: ok | no | yay. text = the teaching part. textFirst: say the text before the cheer */
 async function cheer(kind,text,textFirst){const list=MOM[kind].length?MOM[kind]:(kind=='yay'?MOM.ok:[]);
